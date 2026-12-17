@@ -1,5 +1,9 @@
 # Natzbot
 
+*Disclaimer:* bot ini dibuat memakai Claude Opus 5.5 dengan kontribusi pemilik akun sebesar 40% dan claude 60%, pemilik akun merancang fitur-fitur awal yang nantinya dikembangkan oleh claude, disini kenapa tidak ditambahkan fitur seperti youtube downloader dll, karena pemilik akun menjaga hak cipta konten yang dimiliki orang lain.
+
+***Readme.md dibuat oleh claude***
+
 Bot WhatsApp serba bisa berbasis [Baileys](https://github.com/WhiskeySockets/Baileys) (Node.js), dirancang supaya mudah dipasang di **Termux** (Android) maupun VPS Linux. Berisi **213 perintah** dalam 14 kategori: stiker, efek media, AI, game grup, gacha kartu, keuangan pribadi, alat bantu, info, moderasi grup, sistem limit/premium/sewa, dan lainnya.
 
 ![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue) ![Platform](https://img.shields.io/badge/platform-Termux%20%7C%20Linux-lightgrey)
